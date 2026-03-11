@@ -44,13 +44,13 @@ pipeline {
 
         stage('Deploy to Tomcat') {
             steps {
-                bat 'copy target\\*.war "C:\\Program Files\\Apache Software Foundation\\Tomcat 10.1\\webapps\\"'
+                bat 'copy target\\*.war "C:\\Program Files\\Apache Software Foundation\\Tomcat 11.0\\webapps"'
             }
         }
 
         stage('Start Tomcat Server') {
             steps {
-                bat '"C:\\Program Files\\Apache Software Foundation\\Tomcat 10.1\\bin\\startup.bat"'
+                bat '"C:\\Program Files\\Apache Software Foundation\\Tomcat 11.0\\bin\\startup.bat"'
             }
         }
 
